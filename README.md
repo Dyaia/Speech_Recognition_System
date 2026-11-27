@@ -1,3 +1,5 @@
+![Speech Recognition System Banner](assets/banner.jpg)
+
 # Audio Deepfake Detection & Speech Recognition System
 
 End-to-end deep learning pipeline for classifying real vs. AI-generated (deepfake) speech.
